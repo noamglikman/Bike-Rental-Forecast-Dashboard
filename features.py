@@ -17,7 +17,7 @@ def build_calendar_features(df):
     result["hour"] = timestamps.dt.hour
 
     # UCI dataset uses Sunday=0, Monday=1, ..., Saturday=6
-    result["weekday"] = (timestamps.dt.weekday + 1) % 7
+    result["weekday"] = (timestamps.dt.day_of_week + 1) % 7
 
     result["month"] = timestamps.dt.month
     result["holiday"] = df["holiday"]
