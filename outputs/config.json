@@ -1,0 +1,101 @@
+{
+  "default": "Ridge",
+  "settings": {
+    "Seasonal baseline": {},
+    "Ridge": {
+      "alpha": 0.1
+    },
+    "Lasso": {
+      "alpha": 0.01
+    },
+    "Poisson": {
+      "alpha": 0.001
+    },
+    "Bayesian": {
+      "alpha": 0.0001,
+      "noise_variance": 1174.5664739201065
+    }
+  },
+  "periods": {
+    "train": [
+      "2011-01-01",
+      "2012-04-30"
+    ],
+    "validation": [
+      "2012-05-01",
+      "2012-07-31"
+    ],
+    "test": [
+      "2012-08-01",
+      "2012-12-31"
+    ]
+  },
+  "tie_rule": "first candidate in listed order; model order as in MODELS",
+  "feature_names": [
+    "hour_0.0",
+    "hour_1.0",
+    "hour_2.0",
+    "hour_3.0",
+    "hour_4.0",
+    "hour_5.0",
+    "hour_6.0",
+    "hour_7.0",
+    "hour_8.0",
+    "hour_9.0",
+    "hour_10.0",
+    "hour_11.0",
+    "hour_12.0",
+    "hour_13.0",
+    "hour_14.0",
+    "hour_15.0",
+    "hour_16.0",
+    "hour_17.0",
+    "hour_18.0",
+    "hour_19.0",
+    "hour_20.0",
+    "hour_21.0",
+    "hour_22.0",
+    "hour_23.0",
+    "weekday_0.0",
+    "weekday_1.0",
+    "weekday_2.0",
+    "weekday_3.0",
+    "weekday_4.0",
+    "weekday_5.0",
+    "weekday_6.0",
+    "month_1.0",
+    "month_2.0",
+    "month_3.0",
+    "month_4.0",
+    "month_5.0",
+    "month_6.0",
+    "month_7.0",
+    "month_8.0",
+    "month_9.0",
+    "month_10.0",
+    "month_11.0",
+    "month_12.0",
+    "lag_1",
+    "lag_24",
+    "lag_168",
+    "rolling_mean_24",
+    "temp_lag_1",
+    "hum_lag_1",
+    "windspeed_lag_1",
+    "holiday",
+    "workingday",
+    "lag_1_missing",
+    "lag_24_missing",
+    "lag_168_missing",
+    "rolling_mean_24_missing",
+    "temp_lag_1_missing",
+    "hum_lag_1_missing",
+    "windspeed_lag_1_missing"
+  ],
+  "historical_features": "exact timestamps, complete previous 24 hours; seven missing flags",
+  "transformation": "training median, one-hot, standard scaling; unknown categories all zero",
+  "tolerance": 1e-07,
+  "noise_rule": "fixed alpha=1 training Ridge residual MSE times 0.5, 1 or 2",
+  "fit_time_definition": "selected candidate fit only, excludes preprocessing and search",
+  "nonzero_tolerance": 1e-08
+}
